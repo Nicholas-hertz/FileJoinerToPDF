@@ -52,7 +52,7 @@ pyrightconfig.json
 # ── PyInstaller ───────────────────────────────────────────────────────────
 *.spec
 build/
-dist/
+# dist/ is tracked so the compiled EXE is included in the repo
 
 # ── Project-specific ──────────────────────────────────────────────────────
 #testData/
